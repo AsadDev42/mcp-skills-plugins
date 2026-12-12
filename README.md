@@ -139,3 +139,9 @@ Source: [@rakeshmahantiai1 ki post](https://www.instagram.com/p/Dgu0xarE2xx/) �
 ## Design resources (Asad ki bheji hui Instagram post se, 12 Dec 2026)
 
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — 134 DESIGN.md files ki curated collection (developer-focused websites ka design analysis). Source post: [@felipe.sf.insider](https://www.instagram.com/p/DgjJc3YNUMP/). Tareeqa: DESIGN.md apne project mein copy karo, agent ko bolo "build me a page that looks like this" — UI usi design language mein consistent banta hai. Har file mein: visual theme, color palette + roles, typography rules, component stylings, layout principles, depth/elevation, do's and don'ts, responsive behavior, agent prompt guide.
+
+## Antigravity Skills — CodeHype post (2026-12-12)
+Source: https://www.instagram.com/p/DgxErDzEwzA/ (@codehype_, "30 Antigravity Skills for 2027")
+Categories: Vibe Coding, Security, UI Design, Marketing, Video Editing.
+Named skills: Superpowers, GetShitDone, Webapp Testing, Playwright, MCP Builder, Expo Skills, Skill Creator, iOS Simulator, Static Analysis, Sharp Edges, Differential Review, ffuf Web Fuzzing, Variant Analysis, FP Check, Supply Chain Risk Auditor, Insecure Defaults. (UI Design, Marketing aur Video Editing slides ki tafseel post mein hai.)
+Note: ye skills Antigravity/Claude Agent Skills format mein hain; install karne se pehle har skill ka asal repo verify karna hai.
