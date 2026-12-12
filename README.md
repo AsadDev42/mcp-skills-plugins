@@ -172,3 +172,14 @@ Repo: https://github.com/microsoft/TokenEconomizer (Microsoft Research + UC Berk
 Kaam: coding agent ke tokens 18-31% kam karta hai. Past sessions se micro-skills seekhta hai, unused tools/MCPs hata deta hai.
 Install (Claude Code): git clone, phir `claude plugin marketplace add "$PWD/TokenEconomizer"`, phir `claude plugin install tokeneconomizer@tokeneconomizer`, phir `/tokeneconomizer:status`.
 Muse mein clone kar liya hai: ~/workspace/muse-tools/TokenEconomizer. Antigravity CLI ke liye experimental support bhi hai.
+
+## 7 Claude Skills Replace a Team — @sahni.ai post (2026-12-12)
+Source: https://www.instagram.com/p/DgxNgjYE0lJ/
+1. Stitch Skills — prompt se UI design / app screens
+2. Shotcraft — apni site se promo videos
+3. Google Workspace CLI — Gmail, Calendar, Drive chalana
+4. AI Knowledge Work plugins (Anthropic) — sales, legal, finance
+5. Obsidian Skills — note-taking
+6. Marketing Skills — copy, SEO, ads, emails
+7. Karpathy Skills — Andrej Karpathy ki advice par, Claude Code guidelines (239,777 stars claim)
+Note: install se pehle har skill ka asal GitHub repo verify karna hai.
