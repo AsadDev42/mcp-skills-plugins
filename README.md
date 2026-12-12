@@ -183,3 +183,9 @@ Source: https://www.instagram.com/p/DgxNgjYE0lJ/
 6. Marketing Skills — copy, SEO, ads, emails
 7. Karpathy Skills — Andrej Karpathy ki advice par, Claude Code guidelines (239,777 stars claim)
 Note: install se pehle har skill ka asal GitHub repo verify karna hai.
+Counts update (2026-12-12):
+- Video editing collection: 105 numbered repos + posts
+- MCP/skills/plugins: 15 sections (top 50 + installed + Antigravity + posts)
+- Muse tools cloned: 34 repos (incl. agency-agents, TokenEconomizer)
+- Custom skills installed: 16 (incl. the_agency, 271 agents)
+- OmniSocial tool repo alag hai
