@@ -196,3 +196,9 @@ Post ka dawa: Claude ke liye 100 cheezain (skills, MCP servers, plugins, tools) 
 Sach: asal 100 wali list post mein nahi hai, comment "100" karne par resources/guide DM mein milta hai. Is liye yahan sirf post ka record hai, list ka dawa nahi.
 Categories jo is tarah ki lists mein aam hoti hain aur humaray kaam ki hain: design/frontend, SEO/marketing, security, testing/browser automation, docs/writing, automation/workflows, video/media.
 Humara usool wahi hai: saari 100 install nahi karni, roz ke kaam se milti 3-5 chuno, har skill ka asal GitHub repo verify karo, SKILL.md parho, phir install karo. OmniSocial par in categories ki relevant skills apply ki gayi hain, tafseel OmniSocial repo ke SKILLS-APPLIED.md mein hai.
+
+## Treg — pay-per-call tool catalog (2026-12-12)
+Source reel: https://www.instagram.com/reel/De-6ZgSI0tw/ (@madetoscale2026, "1 billion contacts, seedha Claude ke andar")
+Verified repo: https://github.com/superdesigndev/treg — product https://treg.to
+Kaam: AI agent ko aik token se bohat se data providers (Apollo, Hunter, Tomba, People Data Labs waghera) se jodta hai: log/company search, verified work emails, is ke ilawa SEO, social, ads aur generation tools bhi catalog mein hain. Subscription nahi, pay-per-call hai, miss free honay ka dawa hai, chhota free starting balance advertise hota hai.
+Sach / hifazat: ye muft tool nahi hai, prepaid balance se paisay kat-tay hain, is liye Asad ki free-tools-only rule ke tehat har paid call se pehle price dikha kar approval lazmi hai. Muse mein wrapper skill install hai (custom-skills/treg), lekin account/token connect nahi hai. Upstream clone execution-risk check mein ruka tha, is liye us ka code yahan run/copy nahi kiya gaya. Client privacy aur no-spam rule har haal mein lagu hai.
