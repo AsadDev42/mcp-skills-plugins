@@ -189,3 +189,10 @@ Counts update (2026-12-12):
 - Muse tools cloned: 34 repos (incl. agency-agents, TokenEconomizer)
 - Custom skills installed: 16 (incl. the_agency, 271 agents)
 - OmniSocial tool repo alag hai
+
+## 100 Things to Install in Claude — @aiagently post (2026-12-12)
+Source: https://www.instagram.com/p/DgvJia0CJHx/ (@aiagently, "100 Things to Install in Claude")
+Post ka dawa: Claude ke liye 100 cheezain (skills, MCP servers, plugins, tools) aik jagah.
+Sach: asal 100 wali list post mein nahi hai, comment "100" karne par resources/guide DM mein milta hai. Is liye yahan sirf post ka record hai, list ka dawa nahi.
+Categories jo is tarah ki lists mein aam hoti hain aur humaray kaam ki hain: design/frontend, SEO/marketing, security, testing/browser automation, docs/writing, automation/workflows, video/media.
+Humara usool wahi hai: saari 100 install nahi karni, roz ke kaam se milti 3-5 chuno, har skill ka asal GitHub repo verify karo, SKILL.md parho, phir install karo. OmniSocial par in categories ki relevant skills apply ki gayi hain, tafseel OmniSocial repo ke SKILLS-APPLIED.md mein hai.
