@@ -159,3 +159,9 @@ Source: https://www.instagram.com/p/Dfzja_lI_3L/ ("Don't use Claude without thes
 9. Scrapling
 10. Diagram Design
 Note: install se pehle har repo ka asal GitHub link verify karna hai (post mein sirf naam hain).
+
+## 48 Claude Skills — @ai.byarsh post (2026-12-12)
+Source: https://www.instagram.com/p/DgrA5h5oQr-/ ("48 Claude Skills that turn Claude into a full team")
+Categories: marketing, design, coding, research, AI video, frontend design, social media workflows, video development, writing, SEO, product management, browser automation, generative media.
+Mashwara post ka: saari install mat karo, roz ke kaam se milti 3-5 se shuru karo, prompt mein skill ka naam lo.
+Full list install steps ke saath comment "SKILLS" par DM mein milti hai.
