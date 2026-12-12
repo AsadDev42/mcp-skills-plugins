@@ -165,3 +165,10 @@ Source: https://www.instagram.com/p/DgrA5h5oQr-/ ("48 Claude Skills that turn Cl
 Categories: marketing, design, coding, research, AI video, frontend design, social media workflows, video development, writing, SEO, product management, browser automation, generative media.
 Mashwara post ka: saari install mat karo, roz ke kaam se milti 3-5 se shuru karo, prompt mein skill ka naam lo.
 Full list install steps ke saath comment "SKILLS" par DM mein milti hai.
+
+## TokenEconomizer — Microsoft plugin (2026-12-12, installed)
+Source reel: https://www.instagram.com/reel/Dgw7LmUAH5t/ (@nick_saraev)
+Repo: https://github.com/microsoft/TokenEconomizer (Microsoft Research + UC Berkeley, free, Apache-2.0)
+Kaam: coding agent ke tokens 18-31% kam karta hai. Past sessions se micro-skills seekhta hai, unused tools/MCPs hata deta hai.
+Install (Claude Code): git clone, phir `claude plugin marketplace add "$PWD/TokenEconomizer"`, phir `claude plugin install tokeneconomizer@tokeneconomizer`, phir `/tokeneconomizer:status`.
+Muse mein clone kar liya hai: ~/workspace/muse-tools/TokenEconomizer. Antigravity CLI ke liye experimental support bhi hai.
