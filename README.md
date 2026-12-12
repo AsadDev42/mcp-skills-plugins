@@ -145,3 +145,17 @@ Source: https://www.instagram.com/p/DgxErDzEwzA/ (@codehype_, "30 Antigravity Sk
 Categories: Vibe Coding, Security, UI Design, Marketing, Video Editing.
 Named skills: Superpowers, GetShitDone, Webapp Testing, Playwright, MCP Builder, Expo Skills, Skill Creator, iOS Simulator, Static Analysis, Sharp Edges, Differential Review, ffuf Web Fuzzing, Variant Analysis, FP Check, Supply Chain Risk Auditor, Insecure Defaults. (UI Design, Marketing aur Video Editing slides ki tafseel post mein hai.)
 Note: ye skills Antigravity/Claude Agent Skills format mein hain; install karne se pehle har skill ka asal repo verify karna hai.
+
+## Claude GitHub Repos — @aiagently post (2026-12-12)
+Source: https://www.instagram.com/p/Dfzja_lI_3L/ ("Don't use Claude without these 10 GitHub Repos")
+1. Ponytail
+2. Hallmark
+3. Last 30 Days
+4. Humanizer
+5. Impeccable
+6. REA
+7. Graphy
+8. Taste Skills
+9. Scrapling
+10. Diagram Design
+Note: install se pehle har repo ka asal GitHub link verify karna hai (post mein sirf naam hain).
