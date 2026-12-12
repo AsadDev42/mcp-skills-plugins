@@ -1,0 +1,141 @@
+# MCP, Skills aur Plugins — Top 50 Collection
+
+Asad Farooq ke kaam (video editing, design, web, SEO, agency) ke liye top 50 MCP servers, agent skills aur plugins. Verified 12 December 2026. Stars approximate. ⭐ = must-install top 10.
+
+Antigravity aur Claude Code dono open Agent Skills standard (`SKILL.md`) use karte hain: workspace skills `.agents/skills/`, global Antigravity skills `~/.gemini/config/skills/`. `npx skills add …` ke saath `-a antigravity` / `-a claude-code` aur `-g` (global) lagao jahan chahiye.
+
+⚠️ Safety: skills scripts chala sakti hain — install se pehle `SKILL.md` parho, aur bari collections se sirf aik aik skill chuno, sab install na karo.
+
+## A) MCP Servers (28)
+
+### Official reference servers (sab aik repo mein)
+
+1. ⭐ [Filesystem](https://github.com/modelcontextprotocol/servers) — ~92.6k stars (shared repo) — Agent sirf allowed folders mein files parhta/likhta hai; project files, scripts, captions, exports ke liye lazmi.
+2. [Memory](https://github.com/modelcontextprotocol/servers) — ~92.6k — Local knowledge graph; agent clients, projects, preferences yaad rakhta hai.
+3. [Sequential Thinking](https://github.com/modelcontextprotocol/servers) — ~92.6k — Mushkil kaam ko clear steps mein torta hai; edits, websites, SEO planning ke liye.
+4. [Fetch](https://github.com/modelcontextprotocol/servers) — ~92.6k — Web page ko saaf text mein parhta hai; competitor pages, articles, docs.
+5. [Git](https://github.com/modelcontextprotocol/servers) — ~92.6k — Local repo status, diffs, branches, history.
+6. [Time](https://github.com/modelcontextprotocol/servers) — ~92.6k — Sahi time aur timezone conversion; USA/EU/Gulf client deadlines ke liye.
+
+### Development & browser
+
+7. ⭐ [GitHub MCP Server](https://github.com/github/github-mcp-server) — ~35.1k — Official: repos, issues, PRs, code search, Actions. Pixel2Tech aur Flow-sync ka core tool.
+8. [Playwright MCP](https://github.com/microsoft/playwright-mcp) — ~40.6k — Microsoft browser automation; agent asal user ki tarah click/type/test karta hai.
+9. ⭐ [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — ~55.2k — Google ka Chrome server: console errors, network, screenshots, performance; SEO/speed fixing ke liye best.
+10. ⭐ [Context7](https://github.com/upstash/context7) — ~66.3k — Current library docs on demand; purana/ghalat React, TanStack, Tailwind, Firebase code rokta hai.
+
+### Design, backend & productivity
+
+11. ⭐ [Figma MCP Server](https://github.com/figma/mcp-server-guide) — ~2.0k — Official Figma connection; Figma frames se accurate web pages.
+12. [Firebase MCP Server](https://github.com/firebase/firebase-tools) — ~4.5k — Official: projects, Auth, Firestore, rules, deploys.
+13. [Supabase MCP Server](https://github.com/supabase/mcp) — ~3.0k — Official Supabase: tables, SQL, config.
+14. ⭐ [Google Workspace MCP](https://github.com/taylorwilsdon/google_workspace_mcp) — ~3.7k — Gmail, Drive, Calendar, Docs, Sheets; agency email, files, proposals, scheduling.
+15. [Notion MCP Server](https://github.com/makenotion/notion-mcp-server) — ~4.7k — Official Notion (ab hosted remote server recommended); SOPs, content plans, client notes.
+16. [Slack MCP](https://github.com/slackapi/slack-skills-plugin) — Official Slack plugin/hosted MCP; team channels, client updates.
+
+### Search, scraping & SEO research (API keys chahiye; free limits check karo)
+
+17. [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) — ~1.6k — Official Brave web/news/image/video search.
+18. [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) — ~2.5k — Search/extract/map/crawl research ke liye.
+19. [Exa MCP](https://github.com/exa-labs/exa-mcp-server) — ~5.2k — Semantic search; milti-julti brands, articles, companies.
+20. [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) — ~7.4k+ — Scraping/crawling saaf text mein; SEO audits, competitor analysis.
+
+### Video, media & creative (editing-app bridges community projects hain — pehle duplicate project par test karo)
+
+21. [YouTube MCP Server](https://github.com/ZubeidHendricks/youtube-mcp-server) — ~548 — Videos/channels search, transcripts; YouTube research, hooks, titles.
+22. [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) — ~4.7k — Resolve projects, timelines, media, colour, renders control (full scripting ke liye Studio chahiye ho sakta hai).
+23. [After Effects MCP](https://github.com/Dakkshin/after-effects-mcp) — ~774 — After Effects mein compositions aur scripts; repeatable motion graphics.
+24. [Adobe Premiere Pro MCP](https://github.com/hetpatel-11/adobe_premiere_pro_mcp) — ~947 — Premiere sequences, timeline editing, captions, effects, exports agent se.
+25. [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — ~14.1k — Local FFmpeg tools via MCP: cuts, captions, reframing, loudness, platform exports; Reels/Shorts automation ke liye strong.
+26. [Replicate MCP Server](https://github.com/replicate/replicate-mcp) — Official Replicate: image/video/audio/upscale models (runs par paisay lag sakte hain).
+27. [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) — ~38.2k — Agent se 3D scenes; product visuals, intros, 3D experiments.
+28. [ElevenLabs MCP Server](https://github.com/elevenlabs/elevenlabs-mcp) — ~1.6k — Official voice/audio (hosted MCP ab preferred); voiceovers.
+
+## B) Skills & Collections (14)
+
+29. ⭐ [anthropics/skills](https://github.com/anthropics/skills) — ~200k — `npx skills add anthropics/skills --skill frontend-design` — Anthropic official pack: `frontend-design` generic "AI slop" UI khatam karta hai, plus document skills (docx/pdf/pptx/xlsx), `skill-creator`, webapp testing.
+30. ⭐ [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — ~35.6k — `npx skills add vercel-labs/agent-skills --skill web-design-guidelines` (aur `vercel-react-best-practices`) — React performance rules + 100+ design/a11y/UX audit rules.
+31. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — ~163k — `npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max` — Design intelligence: styles, palettes, font pairings; UI banane se pehle poora design system.
+32. ⭐ [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) — ~35k — `npx skills add AgriciDaniel/claude-seo --skill seo-audit` — 25 SEO sub-skills: technical audit, schema, E-E-A-T, local SEO, GEO/AEO.
+33. ⭐ [remotion-dev/skills](https://github.com/remotion-dev/skills) — `npx skills add remotion-dev/skills` — Remotion official skills: React code se videos banana, caption, preview, render; programmatic reels/ads.
+34. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — ~66k — `npx skills add coreyhaines31/marketingskills` — 50+ marketing skills: copywriting, cold email, CRO, social, video, ads, ai-seo.
+35. [firebase/agent-skills](https://github.com/firebase/agent-skills) — ~0.5k — `npx skills add firebase/agent-skills --agent=antigravity` — Google official Firebase skills: Auth, Firestore, Hosting, security-rules auditor.
+36. [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) — ~27k — `npx skills add GoogleChrome/modern-web-guidance` — 280 modern web features ki guidance; agent purana CSS/JS nahi likhta.
+37. [social-media-skills/video-editing-skill](https://github.com/social-media-skills/video-editing-skill) — `npx skills add social-media-skills/video-editing-skill -g` — Free local pipeline (Python + ffmpeg): transcript, silence/retake cuts, punch-ins, captions, chapters; pehle edit plan dikhata hai.
+38. [affaan-m/ECC — video-editing skill](https://github.com/affaan-m/ecc) — ~320k (poora repo) — `npx skills add affaan-m/ecc --skill video-editing` — Transcript → edit list → ffmpeg cuts → Remotion overlays → CapCut polish. Sirf ye skill lagao, poora pack 300+ skills hai.
+39. [roysahar11/agentic-video-editing-collab](https://github.com/roysahar11/agentic-video-editing-collab) — clone + symlink skills (SETUP.md dekho) — Agent ffmpeg cuts tayyar karta hai, FCP 7 XML timeline Premiere Pro (tested) ya DaVinci mein refine karo.
+40. [figma/mcp-server-guide — Figma skills](https://github.com/figma/mcp-server-guide) — ~2.1k — `npx skills add figma/mcp-server-guide --skill figma-use` — Figma official MCP skills; Figma MCP server (#11) chahiye.
+41. [shadcn-ui/ui — shadcn skill](https://github.com/shadcn-ui/ui) — ~126k (poora repo) — `npx skills add shadcn-ui/ui --skill shadcn` — Project ki asal config parh kar components sahi tareeqay se add/fix karta hai.
+42. [blader/humanizer](https://github.com/blader/humanizer) — ~79k — `npx skills add blader/humanizer --global` — AI-sounding text ko natural human writing banata hai; outreach DMs, proposals, captions, blogs.
+43. [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) (~11.7k) + [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) (~3.1k) — Paid-media audits (Google/Meta/TikTok/YouTube) client-ready reports ke saath, plus research-first blog writer.
+
+## C) Plugins, Marketplaces & Directories (7)
+
+44. [skills.sh](https://skills.sh) + [vercel-labs/skills](https://github.com/vercel-labs/skills) — `npx skills find [query]`, `npx skills add owner/repo` — Main open directory aur installer CLI (75+ agents incl. Antigravity, Claude Code); har skill search yahin se shuru karo.
+45. [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — ~49k — `/plugin install <name>@claude-plugins-official` — Anthropic official plugin marketplace; Claude Code plugins ke liye sab se safe pehli jagah.
+46. [obra/superpowers](https://github.com/obra/superpowers) — ~335k — Antigravity: `agy plugin install https://github.com/obra/superpowers` — Disciplined build method (brainstorm → plan → TDD → review → verify); har task ka behaviour badal deta hai, pehle aik project par try karo.
+47. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — ~121k — Antigravity: `agy plugin install https://github.com/addyosmani/agent-skills.git` — 26 production-grade engineering skills, native Antigravity plugin support.
+48. **Antigravity Marketplace — "Build with Google"** (in-app: Customizations → Marketplace) — Google first-party bundles: Firebase, Chrome DevTools, Google Cloud, Gemini, plus partner plugins (Firecrawl waghera).
+49. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — ~51k — `npx skills add sickn33/agentic-awesome-skills --skill <name>` — 3,000+ skills ka community catalog: SEO, marketing, video, design; library hai, sab install kabhi na karo.
+50. [rmyndharis/antigravity-skills](https://github.com/rmyndharis/antigravity-skills) — ~2.3k — `npx @rmyndharis/antigravity-skills search <query>` — "Antigravity Skill Vault": 300+ skills Antigravity format mein, bundle installs (`--bundle core-dev`).
+
+## Pehle ye 10 install karo (is order mein)
+
+1. **Filesystem MCP** (#1) — har project ke liye safe file access.
+2. **GitHub MCP** (#7) — Pixel2Tech/Flow-sync ke repos, issues, PRs.
+3. **Chrome DevTools MCP** (#9) — debugging, screenshots, performance/SEO checks.
+4. **Context7** (#10) — current React/TanStack/Tailwind/Firebase docs.
+5. **Figma MCP** (#11) + **figma-use skill** (#40) — design-to-code baghair guess ke.
+6. **Google Workspace MCP** (#14) — Gmail/Drive/Calendar/Docs agency ke roz ke kaam ke liye.
+7. **frontend-design** (#29) — generic AI-slop UI khatam.
+8. **vercel-labs/agent-skills** (#30) — React best practices + design audits.
+9. **claude-seo** (#32) — repeatable agency SEO audits, GEO/AEO samait.
+10. **remotion-dev/skills** (#33) — React code se programmatic reels/ads.
+
+**Notes:** video-editing app bridges (#22–24) community projects hain, editor wale PC par chalte hain, duplicate project par test karo. Search/media MCPs (#17–20, #26, #28) ko API keys/credits chahiye — free limits check karo.
+
+---
+
+# Jo pehle se Muse mein install hai (Paperclip ke ilawa)
+
+Ye sab Asad ke Muse setup mein pehle se install/use ho raha hai (12 Dec 2026 tak).
+
+## Custom skills (15)
+
+- **claude-seo** — SEO audit system (technical, schema, GEO/AEO checks)
+- **geo-optimizer** — GEO/AI-visibility scoring (Pixel2Tech 94/100)
+- **OpenSEO ki 12 skills:** ai-prompt-research, ai-visibility-audit, competitive-landscape, competitor-analysis, keyword-clustering, keyword-research, link-prospecting, local-seo, seo-audit, seo-coach, seo-project-setup, seo-report
+- **seo_quality_verification** — SEO kaam ki quality verification (sirf presence nahi, quality check)
+
+## Custom connectors / MCP (4)
+
+- **Chrome DevTools MCP** (v1.15.0) — live performance measurement ke liye
+- **Google Search Console MCP** — install hai, connect nahi (2-Step Verification chahiye)
+- **GEO Optimizer connector**
+- **OpenSEO connector** — hosted data paid hai, is liye local skills use hoti hain
+
+## Connected accounts (Muse connectors)
+
+Gmail, GitHub, Instagram, Instagram Messages, Facebook, Google Calendar/Docs/Drive, Spotify, Shopify, Stripe, Meta Business Manager, Threads, Messenger, Places Search, Ticketmaster, FlightAware, 1Password, Shop Pay, UCP, Tailscale, Apple Health, Health Connect.
+
+## Tool repos jo Muse mein clone kiye hue hain (32, reference ke liye)
+
+ComfyUI, FFmpeg-Builds, GSAP, ImageMagick, TypeScript, ai (Vercel AI SDK), ant-design, lossless-cut, lottie-web, lucide, manim, mantine, material-ui, motion, prettier, prisma, query (TanStack Query), radix-primitives, radix-themes, react, react-spring, remotion, router (TanStack Router), storybook, style-dictionary, tailwindcss, three.js, ui (shadcn), vite, whisper, yt-dlp.
+
+## Antigravity Commands (Asad ki bheji hui Instagram post se, 12 Dec 2026)
+
+Source: [@rakeshmahantiai1 ki post](https://www.instagram.com/p/Dgu0xarE2xx/) — "Antigravity 10 Commands" carousel. Note: ye commands post mein dikhaye gaye hain; apne Antigravity version mein check kar lena ke sab available hain ya nahi.
+
+- `/plan` — idea ko step-by-step plan mein badlo
+- `/btw` — main kaam roke baghair side sawal poochho
+- `/browser` — asal browser mein tasks automate karo (testing, uploads)
+- `/goal` — bara goal do, agent plan + execute + verify khud kare
+- `/compact` — lambi context ko chhota karo (post ke mutabiq 128k tokens → 8.7k)
+- `/learn` — corrections aur feedback yaad rakho, dobara apply karo
+- `/swarm` — kai agents parallel chalao
+- `/grill-me` — requirements ke sawal aik aik karke poochho
+- `/automation` — repeat hone wale workflows schedule karo
+
+## Design resources (Asad ki bheji hui Instagram post se, 12 Dec 2026)
+
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — 134 DESIGN.md files ki curated collection (developer-focused websites ka design analysis). Source post: [@felipe.sf.insider](https://www.instagram.com/p/DgjJc3YNUMP/). Tareeqa: DESIGN.md apne project mein copy karo, agent ko bolo "build me a page that looks like this" — UI usi design language mein consistent banta hai. Har file mein: visual theme, color palette + roles, typography rules, component stylings, layout principles, depth/elevation, do's and don'ts, responsive behavior, agent prompt guide.
