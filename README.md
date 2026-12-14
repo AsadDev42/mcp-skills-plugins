@@ -202,3 +202,20 @@ Source reel: https://www.instagram.com/reel/De-6ZgSI0tw/ (@madetoscale2026, "1 b
 Verified repo: https://github.com/superdesigndev/treg — product https://treg.to
 Kaam: AI agent ko aik token se bohat se data providers (Apollo, Hunter, Tomba, People Data Labs waghera) se jodta hai: log/company search, verified work emails, is ke ilawa SEO, social, ads aur generation tools bhi catalog mein hain. Subscription nahi, pay-per-call hai, miss free honay ka dawa hai, chhota free starting balance advertise hota hai.
 Sach / hifazat: ye muft tool nahi hai, prepaid balance se paisay kat-tay hain, is liye Asad ki free-tools-only rule ke tehat har paid call se pehle price dikha kar approval lazmi hai. Muse mein wrapper skill install hai (custom-skills/treg), lekin account/token connect nahi hai. Upstream clone execution-risk check mein ruka tha, is liye us ka code yahan run/copy nahi kiya gaya. Client privacy aur no-spam rule har haal mein lagu hai.
+
+## Lazmi 3 Skills — har AI product build ke liye (Asad, 2026-12-14)
+
+Asad ka standing rule: AI se product banate waqt flow, UI design aur backend consistency kharab hone se bachane ke liye ye 3 skills/tools har project mein lazmi install aur use karne hain. Pehle plan aur design system, phir aik aik step karke code. Direct code se shuru nahi karna.
+
+1. **Superpowers** (obra/superpowers) — direct code likhne se pehle proper planning, user flow aur step-by-step execution.
+   Install: `npx skills add obra/superpowers`
+   Repo: https://github.com/obra/superpowers
+2. **UI/UX Pro Max** (nextlevelbuilder/ui-ux-pro-max-skill) — har page par aik jaisa design system aur UI consistency.
+   Install: `npx skills add nextlevelbuilder/ui-ux-pro-max-skill`
+   Repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+   Muse status: repo pehle se clone hai (~/workspace/muse-tools/ui-ux-pro-max-skill), wrapper skill bhi install hai (custom-skills/ui-ux-pro-max).
+3. **OpenSpec** (Fission-AI/OpenSpec) — frontend, backend aur database ke structure ko lock aur consistent rakhna.
+   Install: `npm install -g @fission-ai/openspec`, phir project mein `openspec init`
+   Repo: https://github.com/Fission-AI/OpenSpec
+
+Usool: inhe install karne ke baad AI ko bolo ke pehle plan aur design system banaye, aur phir ek-ek step karke code likhe. Ye rule OmniSocial/Flow-sync samait har naye product par lagu hai.
