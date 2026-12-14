@@ -219,3 +219,9 @@ Asad ka standing rule: AI se product banate waqt flow, UI design aur backend con
    Repo: https://github.com/Fission-AI/OpenSpec
 
 Usool: inhe install karne ke baad AI ko bolo ke pehle plan aur design system banaye, aur phir ek-ek step karke code likhe. Ye rule OmniSocial/Flow-sync samait har naye product par lagu hai.
+
+## Skill Router — sahi kaam ke liye sahi skill khud chuno (2026-12-15)
+
+Asad ke paas Antigravity/Claude mein 100 skills hain aur har kaam ke liye sahi wali chunna mushkil tha. Skill Router (`skill-router/SKILL.md` is repo mein) ye kaam khud karta hai: AI har task se pehle installed skills scan karta hai (sirf naam + description), task se sab se zyada match wali 1 main skill aur zyada se zyada 1 support skill chunta hai, aur kaam se pehle aik line mein batata hai konsi skill aur kyun. Koi match na ho to Lazmi 3 Skills wala rule chalta hai.
+
+Lagana: Antigravity mein `.agents/skills/skill-router/SKILL.md`, Claude Code mein `.claude/skills/skill-router/SKILL.md`, aur `AGENTS.md` mein aik line: "Har task se pehle skill-router use karo".
