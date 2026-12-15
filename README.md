@@ -225,3 +225,30 @@ Usool: inhe install karne ke baad AI ko bolo ke pehle plan aur design system ban
 Asad ke paas Antigravity/Claude mein 100 skills hain aur har kaam ke liye sahi wali chunna mushkil tha. Skill Router (`skill-router/SKILL.md` is repo mein) ye kaam khud karta hai: AI har task se pehle installed skills scan karta hai (sirf naam + description), task se sab se zyada match wali 1 main skill aur zyada se zyada 1 support skill chunta hai, aur kaam se pehle aik line mein batata hai konsi skill aur kyun. Koi match na ho to Lazmi 3 Skills wala rule chalta hai.
 
 Lagana: Antigravity mein `.agents/skills/skill-router/SKILL.md`, Claude Code mein `.claude/skills/skill-router/SKILL.md`, aur `AGENTS.md` mein aik line: "Har task se pehle skill-router use karo".
+
+## Website Animations (reel se) — 18 Text Animations (Asad, 2026-12-15)
+
+Source reel: https://www.instagram.com/reel/DgoQJnxt4pA/ (@bendoescareer — "18 Text Animations in under 18 seconds")
+
+**Asad ka order (2026-12-15): jab bhi website banani hai, is tarah ki animations websites mein use karni hain.** Ye list website build ke waqt animation chunne ke liye hai — har jagah sab nahi, page aur brand ke hisab se jo suit kare wo lagao, performance aur readability kharab na ho.
+
+| # | Animation | Matlab | Website mein kahan use hogi |
+|---|---|---|---|
+| 1 | Split-flap | Har letter airport board wali flipping tiles ki tarah palat kar aata hai | Hero headline, live/status wale sections, announcement bars |
+| 2 | Typewriter | Text terminal ki tarah aik aik letter type hota hai | Hero subheading, AI/chat product ke demo text, code wale sections |
+| 3 | Scramble decode | Letters pehle uljhe hue ghoomte hain phir asal lafz ban jata hai | Tech/AI brand ke headings, hover effects, section titles |
+| 4 | Mask rise | Letters neeche se mask ke peeche se upar uth kar aate hain | Hero headings, section headings ki entry animation |
+| 5 | Gradient flow | Rang text ke andar behte hue guzarta hai | Hero ke khaas lafz, CTA text, brand highlight words |
+| 6 | Word stagger | Har lafz aik aik karke neeche se girta/uth kar aata hai | Bade headings, taglines, feature intro lines |
+| 7 | Variable weight | Font patle se mota hota jata hai | Headings par hover/scroll effect, emphasis wale lafz |
+| 8 | Marker highlight | Highlighter pen ki tarah rang lafz ke peeche phirta hai | Khaas jumlon, pricing/feature ke important points ko ubharne ke liye |
+| 9 | Number count-up | Number odometer ki tarah ghoom kar asal value par rukta hai | Stats sections (users, projects, saal, rating) |
+| 10 | Rotating word | Aik lafz palat kar doosre lafz mein badal jata hai | Hero headline jahan services/benefits bari bari dikhane hon |
+| 11 | Scroll reveal | Scroll karne par lafz halke se gehre hote jate hain | Lambi story/manifesto type sections, about pages |
+| 12 | Outline to fill | Khali outline wale letters andar se rang se bhar jate hain | Bade display headings, section numbers, hover states |
+| 13 | RGB glitch | Letters mein rang alag alag hokar glitch hota hai | Gaming/tech/edgy brands ke headings, hover effects (har jagah nahi) |
+| 14 | Text on a path | Text gol dairay mein ghoomta hai | Badge/stamp type element, "available for work" wala circular text, footer |
+| 15 | Squiggle underline | Neeche leher wali line draw hoti hai | Links, khaas lafzon ke neeche, CTA ke saath |
+| 16 | 3D extrude | Lafz 3D gehraai ke saath bahar nikalta hai | Bade hero headings, poster type sections |
+| 17 | Text mask | Letters ke andar photo/video dikhta hai | Hero headings jahan brand imagery dikhani ho, portfolio sections |
+| 18 | Strike and replace | Purana lafz kaat kar naya lafz aa jata hai | Before/after, purana tareeqa vs naya tareeqa, pricing/value sections |
