@@ -252,3 +252,14 @@ Source reel: https://www.instagram.com/reel/DgoQJnxt4pA/ (@bendoescareer — "18
 | 16 | 3D extrude | Lafz 3D gehraai ke saath bahar nikalta hai | Bade hero headings, poster type sections |
 | 17 | Text mask | Letters ke andar photo/video dikhta hai | Hero headings jahan brand imagery dikhani ho, portfolio sections |
 | 18 | Strike and replace | Purana lafz kaat kar naya lafz aa jata hai | Before/after, purana tareeqa vs naya tareeqa, pricing/value sections |
+
+## Explainer Video skill — doorlessai/explainer-video (2026-12-16)
+
+Source post: https://www.instagram.com/p/Dg9ZZeAI5gA/ (@rammcodes_)
+Repo: https://github.com/doorlessai/explainer-video (MIT, 2,033 stars jab check kiya)
+
+Aik skill `explainer-video` hai jo ideas, scripts aur articles ko animated explainer videos mein badalti hai. 132 style templates, 8 categories, 100+ YouTube channel styles (Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog, MetaBallStudios) aur 32 developer launch/CLI/Shorts templates. Video Three.js + Canvas code se banti hai, AI generation kharcha zero. 16:9 aur 9:16 dono, neural TTS, word-aligned captions, 14 Foley SFX, 6 BGM beds, -14 LUFS mastering, dual-aspect readcheck QA gate.
+
+Skill ke hisay jo nikaal kar edit-crew-ae ki knowledge base mein add kiye: style catalog, director playbook (physical world, type budget), retention hooks (5 formulas), beat pacing, motivated camera, abstract-to-visual 8 structures, dual-aspect safe zones, readcheck QA numbers, voiceover-first timing, sound design map, deterministic render, multi-act structure.
+
+Lagana: `npx skills add doorlessai/explainer-video` ya repo clone karke `skills/explainer-video/SKILL.md`. Claude Code, Codex, Antigravity, Cursor sab par chalta hai. Kisi creator ke style mein video publish karo to asal creator ko credit do.
