@@ -263,3 +263,13 @@ Aik skill `explainer-video` hai jo ideas, scripts aur articles ko animated expla
 Skill ke hisay jo nikaal kar edit-crew-ae ki knowledge base mein add kiye: style catalog, director playbook (physical world, type budget), retention hooks (5 formulas), beat pacing, motivated camera, abstract-to-visual 8 structures, dual-aspect safe zones, readcheck QA numbers, voiceover-first timing, sound design map, deterministic render, multi-act structure.
 
 Lagana: `npx skills add doorlessai/explainer-video` ya repo clone karke `skills/explainer-video/SKILL.md`. Claude Code, Codex, Antigravity, Cursor sab par chalta hai. Kisi creator ke style mein video publish karo to asal creator ko credit do.
+
+## Antigravity video editor workflow — HyperFrames, Remotion, video-use (2026-12-16)
+
+Source post: https://www.instagram.com/p/DhAu2uZk7zF/ (@rakeshmahantiai1, 10-slide carousel, Google Antigravity ko video editor banana, master prompt se raw clip se reel export tak)
+
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Apache-2.0 — `npx skills add heygen-com/hyperframes` — HTML se video: captions, titles, motion graphics, GSAP timeline, frame-by-frame render MP4/WebM. 10 skills, ~450 catalog blocks. Node 22+ aur FFmpeg chahiye.
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) — React components se programmatic video, intros, explainer scenes, TikTok captions, personalized videos scale par. Individual/3 employees tak free, bari company ko paid license.
+- [browser-use/video-use](https://github.com/browser-use/video-use) — MIT — Conversational video editing skill: LLM video parhta hai dekhta nahi, word-level transcript ~12KB, filler cut, color grade, subtitle burn, self-eval render loop. ElevenLabs Scribe key chahiye.
+
+Teeno ke rules nikaal kar edit-crew-ae ki knowledge base mein add kar diye hain.
