@@ -293,3 +293,15 @@ Base: OpenJarvis (Stanford Hazy Research + Scaling Intelligence Lab, local-first
 - Setup coding ke baghair: setup Claude Code mein paste + ek free NVIDIA key. `git clone https://github.com/codeWithNitish01/OpenUltron.git` phir README Quick start
 - Limits: naya project (Nov 2026), Windows only, Pilot quality free model par depend karti hai
 - Muse custom skill: open-ultron-voice-assistant. Install Asad ke PC par hoga, reminder hai
+
+## Harness — Agent Harness concept + Harness Open Source (Asad, 2026-12-22)
+
+Repo: [harness/harness](https://github.com/harness/harness) — Apache-2.0, Go, ~39k stars jab check kiya (2026-12-22)
+
+Do alag cheezein hain, confuse na hona:
+
+1. **Agent Harness (concept)** — AI model ke gird wala system jo us se asal kaam karwata hai: files parhna/likhna, tools chalana, sub-agents ko kaam dena, skills aur memory use karna. Claude Code, Antigravity aur Muse khud aik tarah ke harness hain. Ye koi alag install karne wali cheez nahi hai.
+2. **Harness Open Source (repo upar wala)** — self-hosted developer platform: Git code hosting, CI/CD pipelines, hosted dev environments (Gitspaces), artifact registries, sab aik system mein. Drone ka successor hai.
+3. **Harness.io (commercial)** — bari companies ke liye paid software delivery / DevOps platform. Coding language nahi hai.
+
+Install note (2026-12-22 check): Muse ki machine par Harness install nahi hai, aur wahan chalana bhi theek nahi — ye Docker server platform hai (`docker run -p 3000:3000 -p 3022:3022 -v /var/run/docker.sock:/var/run/docker.sock harness/harness`), machine par Docker hai hi nahi aur RAM bhi taqreeban full hai. Asad ke kaam ki asal cheez Agent Harness wala concept hai, jo pehle se Muse/Antigravity/Claude Code mein mil raha hai. Agar kabhi apna Git + CI/CD server chahiye ho to ye repo us ke liye hai, kisi alag server/VPS par chalega.
