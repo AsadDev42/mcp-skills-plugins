@@ -280,3 +280,16 @@ Teeno ke rules nikaal kar edit-crew-ae ki knowledge base mein add kar diye hain.
 2. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) — context rot / lambe kaam ki quality ke liye. `npx @opengsd/gsd-core@latest` (Antigravity CLI chuno)
 3. [coderabbitai/skills](https://github.com/coderabbitai/skills) — CodeRabbit code review, docs https://docs.coderabbit.ai/cli/antigravity — Marketplace se ya `agy plugin install coderabbit`, pehle CLI + sign-in
 4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — pehle se #49 par hai, 3,800+ skills, sirf kaam wale chuno
+
+## Reel DhN98w9xa5Z — Open Ultron PC Voice Assistant (Asad, 2026-12-21)
+
+Source reel: https://www.instagram.com/reel/DhN98w9xa5Z/ (@scalebysarthak, "Comment ULTRON")
+Repo: [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) — Apache-2.0, Windows 10/11
+Base: OpenJarvis (Stanford Hazy Research + Scaling Intelligence Lab, local-first personal AI framework)
+
+- Free voice assistant apne PC par: "Ultron" wake word, apps kholta hai, email/calendar parhta hai, screen dekh kar click guide karta hai (Pilot)
+- Voice ID: sirf owner ki awaaz, voiceprint local ~/.openjarvis, PC se bahar nahi
+- Floating orb + HUD (/ultron), offline wake word, free NVIDIA Nemotron/OpenRouter brain, Ollama local fallback, subscription nahi
+- Setup coding ke baghair: setup Claude Code mein paste + ek free NVIDIA key. `git clone https://github.com/codeWithNitish01/OpenUltron.git` phir README Quick start
+- Limits: naya project (Nov 2026), Windows only, Pilot quality free model par depend karti hai
+- Muse custom skill: open-ultron-voice-assistant. Install Asad ke PC par hoga, reminder hai
