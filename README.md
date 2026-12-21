@@ -273,3 +273,10 @@ Source post: https://www.instagram.com/p/DhAu2uZk7zF/ (@rakeshmahantiai1, 10-sli
 - [browser-use/video-use](https://github.com/browser-use/video-use) — MIT — Conversational video editing skill: LLM video parhta hai dekhta nahi, word-level transcript ~12KB, filler cut, color grade, subtitle burn, self-eval render loop. ElevenLabs Scribe key chahiye.
 
 Teeno ke rules nikaal kar edit-crew-ae ki knowledge base mein add kar diye hain.
+
+## Reel DhNkPnOzPqg — Antigravity 4 Plugins (Asad, 2026-12-21, reminder: Antigravity mein install karne hain)
+
+1. [obra/superpowers](https://github.com/obra/Superpowers) — pehle se #46 par hai. `agy plugin install https://github.com/obra/superpowers`
+2. [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) — context rot / lambe kaam ki quality ke liye. `npx @opengsd/gsd-core@latest` (Antigravity CLI chuno)
+3. [coderabbitai/skills](https://github.com/coderabbitai/skills) — CodeRabbit code review, docs https://docs.coderabbit.ai/cli/antigravity — Marketplace se ya `agy plugin install coderabbit`, pehle CLI + sign-in
+4. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — pehle se #49 par hai, 3,800+ skills, sirf kaam wale chuno
