@@ -305,3 +305,17 @@ Do alag cheezein hain, confuse na hona:
 3. **Harness.io (commercial)** — bari companies ke liye paid software delivery / DevOps platform. Coding language nahi hai.
 
 Install note (2026-12-22 check): Muse ki machine par Harness install nahi hai, aur wahan chalana bhi theek nahi — ye Docker server platform hai (`docker run -p 3000:3000 -p 3022:3022 -v /var/run/docker.sock:/var/run/docker.sock harness/harness`), machine par Docker hai hi nahi aur RAM bhi taqreeban full hai. Asad ke kaam ki asal cheez Agent Harness wala concept hai, jo pehle se Muse/Antigravity/Claude Code mein mil raha hai. Agar kabhi apna Git + CI/CD server chahiye ho to ye repo us ke liye hai, kisi alag server/VPS par chalega.
+
+## Reel DhVbL5gB7e1 — Obscura, AI agents ke liye headless browser (Asad, 2026-12-24, reminder: PC par install karna hai)
+
+Source reel: https://www.instagram.com/reel/DhVbL5gB7e1/ (@techwithjulie, "Comment Obscura for the GitHub link")
+Repo: [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) — Apache-2.0, Rust, ~43k stars (reel ka dawa, repo README se verify)
+Website: https://obscura.sh
+
+- AI agents aur web scraping ke liye free open-source headless browser, Chrome ka replacement nahi, agent ke liye halka browser hai
+- Rust mein bana, V8 JavaScript, Chrome DevTools Protocol endpoint Puppeteer/Playwright ke liye
+- Apne tests mein static page ~51ms vs Chrome ~500ms, takreeban 10x tez (repo benchmark)
+- Built-in MCP server: `obscura mcp` — Claude Desktop/Cursor se connect, agent websites khol, parh, click aur compare kar sakta hai
+- Cloudflare ke Kitesurf prototype ki inspiration bhi yehi tha (repo README)
+- Windows install: GitHub Releases se `obscura-x86_64-windows.zip` download, extract, folder PATH mein. Ya Scoop: `scoop install https://raw.githubusercontent.com/h4ckf0r0day/obscura/main/scoop/obscura.json`
+- Claude Code: `claude mcp add obscura -- /path/to/obscura mcp`
