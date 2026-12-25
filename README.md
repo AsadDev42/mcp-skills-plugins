@@ -332,3 +332,14 @@ Reel mein sirf 5 repos dikhaye gaye, baaki 15 comment LOOP par DM mein band hain
 5. [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) — Apache-2.0, local-first Markdown memory jo Codex, Claude Code, Cursor sab mein saath chalti hai. Setup mein API key lag sakti hai.
 
 Muse mein install (2026-12-25): in 5 repos ko blind install nahi kiya. In ka pattern Muse ki auto-research custom skill mein adapt kiya gaya hai (goal, number, baseline, ek change, verify, keep/revert, correction se rule, ledger). Asad ke PC par in mein se kuch install karna ho to pehle ek project par test karo, khaas taur par OpenEvolve aur Reflexio.
+
+## Reel DemPznRtW1j — Vibe-coded design tells, anti AI-slop checklist (Asad, 2026-12-25)
+
+Source reel: https://www.instagram.com/reel/DemPznRtW1j/ (@nataindata, Natalie Data Engineer)
+Caption ka matlab: Claude skills behtar use karo. Reel mein vibe-coded design ki pehchan ke 30 tells hain, combination pehchan hai, ek tell akela jurm nahi.
+
+- Rang: harsh/rainbow gradient, radial orbs, neon, basic pastel, purple-black
+- Icons/font: default icon set bina wajah, sparkle/emoji icons, default font bina wajah, em dash, "it's not x, it's y"
+- Satah/layout: pure white, dot grid, drop shadow har jagah, liquid glass, soft radius har cheez par, 3 feature cards row, bento grid, colored left stripe, checkmark bullets, 3 pricing tiers, terminal sajawat
+- Saboot/state: fake testimonials, asal demo nahi, skeleton loader nahi, hover sajawat, animated arrows, TOS/privacy policy nahi
+- Hamari research mein add ho gaya: OMNISOCIAL-ANTI-SLOP-RESEARCH aur omnisocial-ux-design skill, har design/QA mein check hoga
