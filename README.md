@@ -319,3 +319,16 @@ Website: https://obscura.sh
 - Cloudflare ke Kitesurf prototype ki inspiration bhi yehi tha (repo README)
 - Windows install: GitHub Releases se `obscura-x86_64-windows.zip` download, extract, folder PATH mein. Ya Scoop: `scoop install https://raw.githubusercontent.com/h4ckf0r0day/obscura/main/scoop/obscura.json`
 - Claude Code: `claude mcp add obscura -- /path/to/obscura mcp`
+
+## Reel DhQWBl3BWax — Self-improving agents, 20 repos ka dawa (Asad, 2026-12-25)
+
+Source reel: https://www.instagram.com/reel/DhQWBl3BWax/ (@moolchandani_nanak, "Comment LOOP")
+Reel mein sirf 5 repos dikhaye gaye, baaki 15 comment LOOP par DM mein band hain, woh list hasil nahi hui. Neeche wohi 5 hain jo reel mein naam aur repo ke saath verify hue. Sab Karpathy ke loop par hain: try karo, jo kaam kare rakho, jo na kare phenk do, bar bar.
+
+1. [karpathy/autoresearch](https://github.com/karpathy/autoresearch) — Karpathy ka apna loop, raat bhar experiments, jeet rakho haar phenko. README MIT kehta hai lekin LICENSE file nahi hai, code copy karne se pehle ye note karo. NVIDIA GPU chahiye, LLM training ke liye hai.
+2. [trevin-creator/autoresearch-mlx](https://github.com/trevin-creator/autoresearch-mlx) — MIT, Apple Silicon Mac port, cloud bill nahi. Asad ke Windows PC par nahi chalega.
+3. [algorithmicsuperintelligence/openevolve](https://github.com/algorithmicsuperintelligence/openevolve) — Apache-2.0, DeepMind AlphaEvolve ka open-source version, code ki kai versions bana kar best rakhta hai. Model API ka kharcha alag.
+4. [ReflexioAI/reflexio](https://github.com/ReflexioAI/reflexio) — Apache-2.0, self-improvement harness, user ki correction ko rule bana kar yaad rakhta hai taake doosri dafa na kehna pare. Kuch advanced features paid tier mein hain.
+5. [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) — Apache-2.0, local-first Markdown memory jo Codex, Claude Code, Cursor sab mein saath chalti hai. Setup mein API key lag sakti hai.
+
+Muse mein install (2026-12-25): in 5 repos ko blind install nahi kiya. In ka pattern Muse ki auto-research custom skill mein adapt kiya gaya hai (goal, number, baseline, ek change, verify, keep/revert, correction se rule, ledger). Asad ke PC par in mein se kuch install karna ho to pehle ek project par test karo, khaas taur par OpenEvolve aur Reflexio.
