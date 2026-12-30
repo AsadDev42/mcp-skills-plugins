@@ -6,7 +6,7 @@ Antigravity aur Claude Code dono open Agent Skills standard (`SKILL.md`) use kar
 
 ⚠️ Safety: skills scripts chala sakti hain — install se pehle `SKILL.md` parho, aur bari collections se sirf aik aik skill chuno, sab install na karo.
 
-> **Designer Skills Collection:** [designer-skills/README.md](designer-skills/README.md) — Slack par Saad/Gul ko bheje gaye 6 links + 44 additional design repos/skills (social, poster, branding, editorial, UI) reasons ke saath.
+> **Designer Skills Collection:** [designer-skills/README.md](designer-skills/README.md) — Slack par Saad/Gul ko bheje gaye 6 links + 74 additional design repos/skills, total 80 (social, poster, branding, editorial, UI sirf 13) reasons ke saath.
 
 ## A) MCP Servers (28)
 
